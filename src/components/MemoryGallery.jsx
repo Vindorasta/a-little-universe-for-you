@@ -54,6 +54,7 @@ function MemoryGallery({ onContinue }) {
                   src={memory.image}
                   alt={memory.title}
                   loading="lazy"
+                  decoding="async"
                   className="memory-image"
                 />
 

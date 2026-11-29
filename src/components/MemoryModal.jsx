@@ -61,6 +61,7 @@ function MemoryModal({ memory, onClose }) {
               <img
                 src={memory.image}
                 alt={memory.title}
+                decoding="async"
                 className="memory-modal-image"
               />
             </div>
